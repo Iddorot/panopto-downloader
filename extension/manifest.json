@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "מוריד Panopto",
+  "version": "1.1",
+  "description": "הורדת הרצאות מ-Panopto למחשב בלחיצה אחת, כולל ייצוא כתוביות כטקסט.",
+  "permissions": ["webRequest", "scripting", "activeTab", "storage"],
+  "host_permissions": [
+    "*://*.panopto.com/*",
+    "*://*.panopto.eu/*",
+    "*://*.cloudfront.net/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "מוריד Panopto: לחצו Play ואז עליי",
+    "default_icon": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+  },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+}
