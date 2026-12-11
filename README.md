@@ -8,7 +8,7 @@
 ✅ עובד בווינדוס ובמק, בדפדפן **Chrome** או **Edge**
 ❌ לא עובד בספארי ולא בטלפון
 
-## ⬇️ [לחצו כאן להורדת התוסף](https://github.com/Iddorot/panopto-downloader/releases/latest/download/panopto-downloader.zip)
+## ⬇️ [לחצו כאן להורדת התוסף](https://github.com/Iddorot/panopto-downloader/raw/main/panopto-downloader.zip)
 
 ---
 
